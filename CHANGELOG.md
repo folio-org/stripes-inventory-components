@@ -1,5 +1,9 @@
 # Change history for stripes-inventory-components
 
+## 2.1.1 IN PROGRESS
+
+- [UISINVCOMP-103](https://folio-org.atlassian.net/browse/UISINVCOMP-103) Add contributor ID and call number ID indexes to query indexes list
+
 ## [2.1.0] (https://github.com/folio-org/stripes-inventory-components/tree/v2.1.0) (2026-04-17)
 
 - [UISINVCOMP-40](https://issues.folio.org/browse/UISINVCOMP-40) "startsWith" search by keyword and title should also search for a title that starts with a quotation mark.

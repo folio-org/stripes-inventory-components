@@ -1,6 +1,9 @@
 # Change history for stripes-inventory-components
 
-* Bump up dependencies.
+## 2.1.1 IN PROGRESS
+
+- Bump up dependencies.
+- [UISINVCOMP-103](https://folio-org.atlassian.net/browse/UISINVCOMP-103) Add contributor ID, call number ID, and subject ID indexes to query indexes list
 
 ## [2.1.0] (https://github.com/folio-org/stripes-inventory-components/tree/v2.1.0) (2026-04-17)
 
